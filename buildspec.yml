@@ -18,6 +18,7 @@ phases:
       - chmod +x sonar-scanner-5.0.1.3006-linux/bin/sonar-scanner
       - export PATH=$PATH:$(pwd)/sonar-scanner-5.0.1.3006-linux/bin
       - echo "PATH is $PATH"
+      - which sonar-scanner
 
   build:
     commands:
